@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://naufalrizky.pages.dev/sitemap.xml
+Sitemap: https://content-creator-web-portfolio.nauffal2005.workers.dev/sitemap.xml
