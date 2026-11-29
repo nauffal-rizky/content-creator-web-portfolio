@@ -6,7 +6,7 @@ export const profileData: ProfileData = {
   headline: "Crafting High-Impact Visual Stories from Concept to Cut.",
   location: "North Bogor, West Java, Indonesia",
   email: "nauffal2005@gmail.com",
-  cvPath: "/cv/CV_Naufal_Nur_Rizky_Content_Creator.pdf",
+  cvPath: "/CV/CV_Naufal Nur Rizky_Content Creator.pdf",
   bioShort:
     "Content Creator and Multimedia Specialist with over 4 years of experience directing, filming, and post-producing compelling digital content. Bridging creative storytelling with digital strategy and Information Systems acumen.",
   bioStory: [
