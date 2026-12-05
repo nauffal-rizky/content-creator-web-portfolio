@@ -1,5 +1,5 @@
 import { Project } from "../types";
-import heroCinematicImg from "../assets/images/hero_cinematic_production_1793076166828.jpg";
+import heroCinematicImg from "../assets/images/cinematic_nora.jpg";
 import angkaTigaImg from "../assets/images/project_angka_tiga_1793076167164.jpg";
 import dnStudioImg from "../assets/images/project_dn_studio_1793076169248.jpg";
 import secondCodeImg from "../assets/images/project_second_code_1793076168291.jpg";
@@ -15,7 +15,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Short-Form & Story Motion",
     year: "2026",
     role: "Motion Designer & Short-Form Editor",
-    coverImage: secondCodeImg,
+    coverImage: "./src/assets/images/mograph_story.jpg",
     aspectRatio: "9:16",
     featured: true,
     summary:
@@ -84,7 +84,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Cinematic Video Production",
     year: "2026",
     role: "Director, Camera Operator & Video Editor",
-    coverImage: angkaTigaImg,
+    coverImage: heroCinematicImg,
     aspectRatio: "16:9",
     featured: true,
     summary:
@@ -139,7 +139,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Motion Graphics",
     year: "2026",
     role: "Motion Graphic Designer & Video Editor",
-    coverImage: dnStudioImg,
+    coverImage: "./src/assets/images/mograph_edukasi.png",
     aspectRatio: "16:9",
     featured: true,
     summary:
@@ -192,7 +192,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Packaging & Brand Design",
     year: "2026",
     role: "Graphic & Packaging Designer",
-    coverImage: heroCinematicImg,
+    coverImage: "./src/assets/images/packaging_designs.jpg",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -246,7 +246,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Product Catalog Design",
     year: "2026",
     role: "Visual Designer & Layout Specialist",
-    coverImage: angkaTigaImg,
+    coverImage: "./src/assets/images/catalogue_products.jpg",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -300,7 +300,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Mobile Commerce Catalog",
     year: "2026",
     role: "Graphic Designer & Content Strategist",
-    coverImage: dnStudioImg,
+    coverImage: "./src/assets/images/catalogue_whatsapp_business.png",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -352,7 +352,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Social Media Carousels",
     year: "2026",
     role: "Content Designer & Copywriter",
-    coverImage: secondCodeImg,
+    coverImage: "./src/assets/images/carousel_designs.jpg",
     aspectRatio: "4:3",
     featured: false,
     summary:
@@ -396,86 +396,5 @@ export const projectsData: Project[] = [
         kind: "folder",
       },
     ],
-  },
-  {
-    id: "second-code-tech-series",
-    slug: "second-code-tech-series",
-    title: "Educational Tech Tutorials & Content Strategy",
-    client: "2econd.code (Independent Brand)",
-    category: "short-form",
-    categoryLabel: "Educational Tech & Short-Form",
-    year: "2022 — Present",
-    role: "Founder, Scriptwriter & Social Media Manager",
-    coverImage: secondCodeImg,
-    aspectRatio: "9:16",
-    featured: false,
-    summary:
-      "Founded and actively manage an educational tech channel across TikTok and Instagram, translating programming concepts and digital literacy into accessible short-form videos.",
-    challenge:
-      "Coding tutorials often suffer from high drop-off rates on mobile platforms. Complex syntax and abstract logic needed to be communicated clearly within short-form attention spans.",
-    creativeConcept:
-      "Paired dynamic typography, visual code breakdowns, and structured script hooks with accessible metaphors to foster community engagement.",
-    productionProcess: [
-      "Conducted digital trend and algorithm analysis to identify relevant programming and tech topics.",
-      "Wrote structured scripts, copy, and captions designed to maximize audience retention.",
-      "Edited multi-part educational campaigns and interactive visual tutorials using CapCut Desktop and Premiere Pro.",
-    ],
-    tools: [
-      "CapCut Desktop",
-      "Adobe Premiere Pro",
-      "Scriptwriting",
-      "Trend & Algorithm Analysis",
-      "AI Workflow Tools",
-    ],
-    deliverables: [
-      "Multi-part programming tutorial campaigns",
-      "Retention-focused scripts and captions",
-      "TikTok & Instagram educational series (@2econd.code)",
-    ],
-    outcomes: [
-      "Consistently drove organic traffic across TikTok and Instagram",
-      "Built and maintained an active independent educational tech brand since 2022",
-    ],
-    videoType: "tutorial",
-  },
-  {
-    id: "yayasan-event-documentary",
-    slug: "yayasan-event-documentary",
-    title: "Foundation Event Documentaries & Live Coverage",
-    client: "Yayasan Cipta Mandiri",
-    category: "documentary",
-    categoryLabel: "Documentary & Live Production",
-    year: "2022 — Present",
-    role: "Multimedia Team & Event Documenter",
-    coverImage: yayasanDocumentaryImg,
-    aspectRatio: "16:9",
-    featured: false,
-    summary:
-      "Operated professional camera equipment and executed post-production editing in Adobe Premiere Pro to document foundation events and deliver polished event recaps.",
-    challenge:
-      "Live foundation events feature dynamic environments, varied lighting, and unscripted moments requiring adaptable camera setups and fast spatial coordination.",
-    creativeConcept:
-      "Authentic documentary coverage focused on capturing genuine human interactions and key event milestones with cohesive post-production pacing.",
-    productionProcess: [
-      "Assisted with logistical setup of multimedia equipment across changing event venues and spatial constraints.",
-      "Operated professional camera equipment to secure clean raw footage of foundation activities.",
-      "Executed post-production video editing and color balancing in Adobe Premiere Pro.",
-    ],
-    tools: [
-      "Professional Camera Equipment",
-      "Adobe Premiere Pro",
-      "Audio Syncing",
-      "Event Logistics",
-    ],
-    deliverables: [
-      "Polished foundation event recap videos",
-      "Promotional multimedia materials",
-      "Organized raw event footage archives",
-    ],
-    outcomes: [
-      "Delivered reliable event recaps and promotional assets for Yayasan Cipta Mandiri since 2022",
-      "Adapted smoothly across varied live event venues and lighting setups",
-    ],
-    videoType: "documentary",
   },
 ];

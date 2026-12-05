@@ -220,11 +220,11 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate }) => {
           </p>
         </div>
 
-        <div className="space-y-8 relative before:absolute before:inset-0 before:left-4 md:before:left-6 before:w-0.5 before:bg-white/[0.08]">
+        <div className="space-y-8 relative before:absolute before:inset-0 before:left-4 md:before:left-5.5 before:w-0.5 before:bg-white/[0.08]">
           {experienceData.map((exp) => (
             <div key={exp.id} className="relative pl-12 md:pl-16 space-y-4">
               {/* Timeline marker */}
-              <div className="absolute left-2.5 md:left-4.5 top-2 -translate-x-1/2 w-3.5 h-3.5 rounded-full bg-amber-400 border-4 border-[#090A0F]" />
+              <div className="absolute left-0.5 md:left-1 top-2 w-7.5 h-7.5 md:w-10 md:h-10  rounded-full bg-amber-400 border-4 border-[#090A0F]" />
 
               <div className="p-6 sm:p-8 rounded-2xl glass-card space-y-5">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/[0.06] pb-4">

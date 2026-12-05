@@ -35,9 +35,11 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
           onClick={() => handleLinkClick("/")}
           className="text-left group flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-md"
         >
-          <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center font-display font-bold text-slate-950 text-sm shadow-sm group-hover:scale-105 transition-transform duration-200">
-            NR
-          </div>
+          <img
+            src="/favicon-32x32.png"
+            alt="Logo"
+            className="sm:w-8 sm:h-8 w-6 h-6"
+          />
           <div className="flex flex-col">
             <span className="font-display font-bold text-base md:text-lg tracking-tight text-white group-hover:text-amber-400 transition-colors">
               {profileData.name}
@@ -128,16 +130,13 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
       {mobileMenuOpen && (
         <div
           id="mobile-navigation-drawer"
-          className="lg:hidden glass-surface border-b border-white/[0.08] px-6 py-6 space-y-4 animate-in fade-in duration-150"
+          className="lg:hidden glass-surface border-b border-white/[0.08] sm:px-6 sm:py-6 px-4 py-5 space-y-4 animate-in fade-in duration-150"
         >
-          <nav
-            aria-label="Mobile navigation"
-            className="flex flex-col space-y-3"
-          >
+          <nav aria-label="Mobile navigation" className="flex flex-col gap-4">
             <button
               type="button"
               onClick={() => handleLinkClick("/")}
-              className={`text-left text-base font-medium py-2 transition-colors ${
+              className={`text-left text-base font-medium transition-colors ${
                 currentPath === "/" ? "text-amber-400" : "text-slate-200"
               }`}
             >
@@ -148,7 +147,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
                 key={link.path}
                 type="button"
                 onClick={() => handleLinkClick(link.path)}
-                className={`text-left text-base font-medium py-2 transition-colors ${
+                className={`text-left text-base font-medium transition-colors ${
                   currentPath === link.path
                     ? "text-amber-400"
                     : "text-slate-200"
@@ -158,7 +157,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
               </button>
             ))}
           </nav>
-          <div className="pt-3 border-t border-white/[0.08] flex flex-col gap-2.5">
+          <div className="pt-4 border-t border-white/[0.08] flex flex-col gap-2.5">
             <button
               type="button"
               onClick={() => handleLinkClick("/contact")}

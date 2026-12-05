@@ -3,7 +3,7 @@ import { ArrowUpRight, Play, Download, CheckCircle2 } from "lucide-react";
 import { profileData } from "../../data/profile";
 import { projectsData } from "../../data/projects";
 import { Project } from "../../types";
-import heroCinematicImg from "../../assets/images/hero_cinematic_production_1793076166828.jpg";
+import heroCinematicImg from "../..//assets/images/cinematic_nora.jpg";
 
 interface HeroSectionProps {
   onNavigate: (path: string) => void;
@@ -30,8 +30,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           <div className="lg:col-span-7 space-y-6">
             {/* Editorial Kicker (Unboxed clean text) */}
             <div className="flex items-center gap-2 text-xs font-medium text-amber-400 tracking-wide uppercase">
-              <span className="w-2 h-2 rounded-full bg-amber-400" />
-              <span>Bogor, West Java</span>
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-amber-400" />
+              <span className="sm:text-xs text-xs">Bogor, West Java</span>
               <span className="text-slate-600" aria-hidden="true">
                 ·
               </span>

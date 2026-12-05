@@ -14,9 +14,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           {/* Brand Info & Mission */}
           <div className="md:col-span-5 space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-amber-400 flex items-center justify-center font-display font-bold text-slate-950 text-sm">
-                NR
-              </div>
+              <img src="/favicon-32x32.png" alt="Logo" />
               <span className="font-display font-bold text-xl tracking-tight text-white">
                 {profileData.name}
               </span>
