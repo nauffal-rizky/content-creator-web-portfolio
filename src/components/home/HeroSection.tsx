@@ -3,7 +3,6 @@ import { ArrowUpRight, Play, Download, CheckCircle2 } from "lucide-react";
 import { profileData } from "../../data/profile";
 import { projectsData } from "../../data/projects";
 import { Project } from "../../types";
-import heroCinematicImg from "../..//assets/images/cinematic_nora.jpg";
 
 interface HeroSectionProps {
   onNavigate: (path: string) => void;
@@ -108,7 +107,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <div className="relative group rounded-2xl p-2.5 bg-gradient-to-b from-white/[0.12] to-white/[0.03] border border-white/[0.1] shadow-2xl">
               <div className="relative aspect-[16/10] rounded-xl overflow-hidden bg-slate-900">
                 <img
-                  src={heroCinematicImg}
+                  src="/images/cinematic_nora.jpg"
                   alt="Naufal Rizky directing on-set camera production"
                   width={1376}
                   height={768}

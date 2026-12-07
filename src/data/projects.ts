@@ -10,7 +10,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Short-Form & Story Motion",
     year: "2026",
     role: "Motion Designer & Short-Form Editor",
-    coverImage: "./src/assets/images/mograph_story.jpg",
+    coverImage: "/images/mograph_story.jpg",
     aspectRatio: "9:16",
     featured: true,
     summary:
@@ -79,7 +79,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Cinematic Video Production",
     year: "2026",
     role: "Director, Camera Operator & Video Editor",
-    coverImage: "./src/assets/images/cinematic_nora.jpg",
+    coverImage: "/images/cinematic_nora.jpg",
     aspectRatio: "16:9",
     featured: true,
     summary:
@@ -134,7 +134,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Motion Graphics",
     year: "2026",
     role: "Motion Graphic Designer & Video Editor",
-    coverImage: "./src/assets/images/mograph_edukasi.png",
+    coverImage: "/images/mograph_edukasi.png",
     aspectRatio: "16:9",
     featured: true,
     summary:
@@ -187,7 +187,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Packaging & Brand Design",
     year: "2026",
     role: "Graphic & Packaging Designer",
-    coverImage: "./src/assets/images/packaging_designs.jpg",
+    coverImage: "/images/packaging_designs.jpg",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -241,7 +241,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Product Catalog Design",
     year: "2026",
     role: "Visual Designer & Layout Specialist",
-    coverImage: "./src/assets/images/catalogue_products.jpg",
+    coverImage: "/images/catalogue_products.jpg",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -295,7 +295,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Mobile Commerce Catalog",
     year: "2026",
     role: "Graphic Designer & Content Strategist",
-    coverImage: "./src/assets/images/catalogue_whatsapp_business.png",
+    coverImage: "/images/catalogue_whatsapp_business.png",
     aspectRatio: "16:9",
     featured: false,
     summary:
@@ -347,7 +347,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Social Media Carousels",
     year: "2026",
     role: "Content Designer & Copywriter",
-    coverImage: "./src/assets/images/carousel_designs.jpg",
+    coverImage: "/images/carousel_designs.jpg",
     aspectRatio: "4:3",
     featured: false,
     summary:
