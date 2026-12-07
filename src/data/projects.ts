@@ -1,9 +1,4 @@
 import { Project } from "../types";
-import heroCinematicImg from "../assets/images/cinematic_nora.jpg";
-import angkaTigaImg from "../assets/images/project_angka_tiga_1793076167164.jpg";
-import dnStudioImg from "../assets/images/project_dn_studio_1793076169248.jpg";
-import secondCodeImg from "../assets/images/project_second_code_1793076168291.jpg";
-import yayasanDocumentaryImg from "../assets/images/project_yayasan_documentary_1793076168817.jpg";
 
 export const projectsData: Project[] = [
   {
@@ -84,7 +79,7 @@ export const projectsData: Project[] = [
     categoryLabel: "Cinematic Video Production",
     year: "2026",
     role: "Director, Camera Operator & Video Editor",
-    coverImage: heroCinematicImg,
+    coverImage: "./src/assets/images/cinematic_nora.jpg",
     aspectRatio: "16:9",
     featured: true,
     summary:
